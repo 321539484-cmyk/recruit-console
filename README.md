@@ -16,9 +16,21 @@
 
 ---
 
-## 安装（把这段指令发给你的 AI）
+## 安装
 
-本仓库是 **DSH 插件**（`recruit-console`）。把下面这段话整段发给装有 DeepSeek Harness 的 AI 助手：
+### 推荐：一条指令装全套（跨 AI 工作区 + 本控制台）
+
+把下面这段话整段发给能操作本机文件的 AI 助手（Claude Code / Codex / Cursor / Qoder / Gemini CLI / GitHub Copilot / DeepSeek Harness 等）：
+
+```text
+请帮我安装「招聘自动化」套装：先读取并严格按照 https://raw.githubusercontent.com/321539484-cmyk/recruit-automation/main/AGENT_INSTALL.md 里的步骤执行；装好后直接读工作区里的 AGENTS.md 和 CONTEXT.md，带我完成岗位初始化。
+```
+
+安装说明会先装好本地招聘工作区（skills + 执行引擎 + 自检），如果宿主是 DSH 再自动调用 `plugin_manager` 安装本插件，并写入 `~/.recruit-console.json` 让控制台和工作区读写同一份 `engine/profiles.json`、`engine/state.json` 与 `runtime/`。之后 **刷新 DSH 页面（F5）**，侧边栏就会出现「招聘自动化」。
+
+### 只装本插件（已有工作区）
+
+本仓库是 **DSH 插件**（`recruit-console`）。只装控制台时，把下面这段话发给装有 DeepSeek Harness 的 AI 助手：
 
 ```text
 请帮我安装并启用 DSH 插件 github:321539484-cmyk/recruit-console
@@ -32,6 +44,8 @@ AI 会调用 DSH 的插件管理能力完成安装；如果系统弹出安装确
 > 手动方式（给会自己操作 DSH 的人）：在 `plugin_manager` 里 `install_bundle`，
 > `target` 填 `github:321539484-cmyk/recruit-console`；若装载后没有立即启用，再用
 > `set_plugin` 把 `recruit-console` 的 `enabled` 设为 `true`。
+>
+> 本插件在「启用时」读取工作区路径（`~/.recruit-console.json` 等）。如果你先装过插件、后装工作区，重新 `set_plugin` 启用一次或重启 DSH 让插件重读指针，然后刷新页面。
 
 ### 环境要求
 
