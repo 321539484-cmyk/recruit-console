@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Recruiting console",
+    "description": "A DeepSeek Harness sidebar console for recruiting: greeting gate and daily cap, job standards judged sequentially with CHECK 1 → CHECK 2 → CHECK 3, plus screening and spend stats."
+  }
+}

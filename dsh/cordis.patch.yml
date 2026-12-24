@@ -1,0 +1,14 @@
+# recruit-console —— 招聘自动化控制台（导航栏整页 + 本地 API）
+#
+# 结构：
+#   lib/index.js   宿主半：读写工作区 <root>/<agint|engine>/state.json 与 profiles.json，
+#                  暴露 /plugins/recruit-console/api/* 路由（仅回环）。
+#   client.js      浏览器半：shell 的 sidebar.panellist 行 + main 整页。
+#
+# 工作区根目录默认 ~/recruit-console（可用插件配置 config.root、环境变量
+# RECRUIT_CONSOLE_ROOT、或 ~/.recruit-console.json 覆盖）。
+# 本行把自己挂成 cordis 插件；webServer 缺失的 profile（headless 等）下
+# 宿主半不注册路由，客户端半也不会有页面，不会影响启动。
+- insert:
+    - id: recruit-console
+      name: 'recruit-console'

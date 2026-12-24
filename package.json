@@ -1,0 +1,59 @@
+{
+  "name": "recruit-console",
+  "version": "0.2.0",
+  "description": "招聘自动化侧边栏控制台：打招呼闸门、岗位标准（CHECK 1 → 2 → 3 逐关判定）与筛选战况。",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "recruiting",
+    "boss-zhipin",
+    "招聘"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/321539484-cmyk/recruit-console.git"
+  },
+  "homepage": "https://github.com/321539484-cmyk/recruit-console#readme",
+  "bugs": {
+    "url": "https://github.com/321539484-cmyk/recruit-console/issues"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.3.0-rc.3 <0.4.0-0"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "client.js",
+    "dsh",
+    "seed",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    },
+    "capabilities": [
+      "fs:read",
+      "fs:write",
+      "subprocess",
+      "network:ingress"
+    ]
+  }
+}
