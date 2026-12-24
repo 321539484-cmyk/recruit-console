@@ -23,7 +23,7 @@
 把下面这段话整段发给能操作本机文件的 AI 助手（Claude Code / Codex / Cursor / Qoder / Gemini CLI / GitHub Copilot / DeepSeek Harness 等）：
 
 ```text
-请帮我安装「招聘自动化」套装：先读取并严格按照 https://raw.githubusercontent.com/321539484-cmyk/recruit-automation/main/AGENT_INSTALL.md 里的步骤执行；装好后直接读工作区里的 AGENTS.md 和 CONTEXT.md，带我完成岗位初始化。
+请帮我安装「招聘自动化」套装：先读取并严格按照 https://raw.githubusercontent.com/321539484-cmyk/recruit-automation/main/AGENT_INSTALL.md 里的步骤执行（如果这个链接打不开，改读 https://github.com/321539484-cmyk/recruit-automation/blob/main/AGENT_INSTALL.md）；装好后直接读工作区里的 AGENTS.md 和 CONTEXT.md，带我完成岗位初始化。
 ```
 
 安装说明会先装好本地招聘工作区（skills + 执行引擎 + 自检），如果宿主是 DSH 再自动调用 `plugin_manager` 安装本插件，并写入 `~/.recruit-console.json` 让控制台和工作区读写同一份 `engine/profiles.json`、`engine/state.json` 与 `runtime/`。之后 **刷新 DSH 页面（F5）**，侧边栏就会出现「招聘自动化」。
