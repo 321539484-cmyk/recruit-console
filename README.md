@@ -45,7 +45,7 @@ AI 会调用 DSH 的插件管理能力完成安装；如果系统弹出安装确
 > `target` 填 `github:321539484-cmyk/recruit-console`；若装载后没有立即启用，再用
 > `set_plugin` 把 `recruit-console` 的 `enabled` 设为 `true`。
 >
-> 本插件在「启用时」读取工作区路径（`~/.recruit-console.json` 等）。如果你先装过插件、后装工作区，重新 `set_plugin` 启用一次或重启 DSH 让插件重读指针，然后刷新页面。
+> 本插件在「启用时」读取工作区路径（`~/.recruit-console.json` 等）。如果你先装过插件、后装工作区，需要让插件重读指针：在 `plugin_manager` 的 `list_plugins` 里找到 `moduleName: "recruit-console"` 的条目（DSH 0.3.x 实测 `entryId: "include:recruit-console"`；`set_plugin` 的 `target` 填这个 entryId，不是包名），先把 `enabled` 设为 `false`，再设回 `true`（或直接重启 DSH）。已经是 `true` 时再传 `true` 不会重新装载。然后刷新页面。
 
 ### 环境要求
 
