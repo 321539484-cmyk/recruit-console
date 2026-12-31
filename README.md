@@ -50,7 +50,7 @@ AI 会调用 DSH 的插件管理能力完成安装；如果系统弹出安装确
 ### 环境要求
 
 - DeepSeek Harness（DSH）Web / 桌面版，带插件管理器（`plugin_manager`）。
-- 开发验证环境：DSH 0.3.0-rc.3 系列（`engines.dsh` 声明 `>=0.3.0-rc.3 <0.4.0-0`）。
+- 已验证环境：DSH 0.3.0-rc.3 系列与 DSH 0.4.0-rc.1（`engines.dsh` 声明 `>=0.3.0-rc.3 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0`）。
 - Node.js ≥ 22（DSH 自带运行环境）。
 
 ---

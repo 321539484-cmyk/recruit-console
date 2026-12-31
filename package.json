@@ -1,6 +1,6 @@
 {
   "name": "recruit-console",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "招聘自动化侧边栏控制台：打招呼闸门、岗位标准（CHECK 1 → 2 → 3 逐关判定）与筛选战况。",
   "license": "MIT",
   "type": "module",
@@ -22,7 +22,10 @@
   },
   "engines": {
     "node": ">=22",
-    "dsh": ">=0.3.0-rc.3 <0.4.0-0"
+    "dsh": ">=0.3.0-rc.3 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
+  },
+  "scripts": {
+    "test": "node --test"
   },
   "exports": {
     ".": "./lib/index.js",
